@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" role="img" aria-label="Capa do filme O Senhor dos Anéis: A Sociedade do Anel">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3F6212"/>
+      <stop offset="1" stop-color="#78350F"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#fundo)"/>
+  <circle cx="204" cy="366" r="228" fill="#fff" fill-opacity="0.10"/>
+  <circle cx="204" cy="366" r="141.35999999999999" fill="#fff" fill-opacity="0.10"/>
+  <circle cx="498" cy="696" r="114" fill="#000" fill-opacity="0.14"/>
+  <text x="40" y="80" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#fff" fill-opacity="0.9">2001</text>
+  <rect x="0" y="594" width="600" height="306" fill="#000" fill-opacity="0.52"/>
+  <text font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="800" fill="#fff"><tspan x="40" y="646">O Senhor dos</tspan><tspan x="40" y="705">Anéis: A</tspan><tspan x="40" y="764">Sociedade do</tspan><tspan x="40" y="823">Anel</tspan></text>
+  <text x="40" y="878" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#fff" fill-opacity="0.85">UniFECAF Flix</text>
+</svg>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UniFECAF Flix | Acervo de filmes</title>
+  <meta name="description" content="Vitrine da UniFECAF Flix: veja o acervo de filmes e busque pelo nome ou pela sinopse.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vitrine.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="topo-conteudo">
+      <a class="marca" href="/" aria-label="UniFECAF Flix, página inicial">
+        <span>UniFECAF</span><span class="marca-flix">Flix</span>
+      </a>
+    </div>
+  </header>
+
+  <section class="hero" aria-labelledby="titulo-hero">
+    <div class="hero-conteudo">
+      <h1 id="titulo-hero">O que vamos assistir hoje?</h1>
+      <p>Procure pelo nome do filme ou por uma palavra da sinopse. A busca responde enquanto você digita.</p>
+
+      <!-- A busca tem formato de ingresso: o botão verde é o "canhoto" -->
+      <form class="ingresso" id="form-busca" role="search" autocomplete="off">
+        <div class="ingresso-campo">
+          <label for="campo-busca">Buscar filme</label>
+          <input id="campo-busca" name="nome" type="search" maxlength="100" placeholder="Ex.: matrix, leão, dinossauros">
+        </div>
+        <div class="ingresso-corte">
+          <button class="ingresso-botao" type="submit">Buscar</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <main class="principal" id="conteudo">
+    <div class="resultado-topo">
+      <h2 id="titulo-acervo">Acervo</h2>
+      <p id="resumo" class="resumo" role="status" aria-live="polite">Abrindo as cortinas...</p>
+      <button type="button" id="limpar-busca" class="botao-texto" hidden>Limpar busca</button>
+    </div>
+
+    <ul id="grade" class="grade" aria-labelledby="titulo-acervo"></ul>
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape-conteudo">
+      <p>Projeto da disciplina Web Programming For Back-End, UniFECAF. Esta vitrine conversa com a própria API pelos três endpoints:</p>
+      <ul>
+        <li><a href="/v1/controle-filmes/filme"><code>GET /v1/controle-filmes/filme</code></a> lista todos os filmes</li>
+        <li><a href="/v1/controle-filmes/filme/1"><code>GET /v1/controle-filmes/filme/1</code></a> busca um filme pelo ID</li>
+        <li><a href="/v1/controle-filmes/filtro/filme?nome=matrix"><code>GET /v1/controle-filmes/filtro/filme?nome=matrix</code></a> filtra por nome ou sinopse</li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Janela com os detalhes de um filme -->
+  <dialog id="detalhes" class="dialogo" aria-labelledby="detalhes-titulo">
+    <div class="dialogo-grade">
+      <button type="button" class="dialogo-fechar" id="fechar-detalhes" aria-label="Fechar detalhes">&times;</button>
+      <div class="dialogo-capa" id="detalhes-capa"></div>
+      <div class="dialogo-info" id="detalhes-info"></div>
+    </div>
+  </dialog>
+
+  <script src="vitrine.js"></script>
+</body>
+</html>

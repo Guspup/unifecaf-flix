@@ -1,0 +1,30 @@
+{
+  "name": "unifecaf-flix-api",
+  "version": "1.0.0",
+  "description": "API REST de filmes da plataforma UniFECAF Flix (Node.js, Express, MVC, Prisma e MySQL)",
+  "main": "src/server.js",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "postinstall": "prisma generate",
+    "capas": "node scripts/gerar-capas.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@prisma/adapter-mariadb": "7.10.1",
+    "@prisma/client": "7.10.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0"
+  },
+  "devDependencies": {
+    "prisma": "7.10.1"
+  }
+}
